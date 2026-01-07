@@ -1,0 +1,344 @@
+﻿> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:dataBindingMergeDependencyArtifactsDebug UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:processDebugNavigationResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:dataBindingGenBaseClassesDebug UP-TO-DATE
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:compileDebugNavigationResources UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+
+> Task :app:compileDebugJavaWithJavac
+.\gradlew.bat : C:\Use
+rs\SSD\AndroidStudioPr
+ojects\ASHASmartCare\a
+pp\src\main\java\com\s
+imats\ashasmartcare\Se
+ttingsActivity.java:52
+: error: cannot find 
+symbol
+At line:1 char:1
++ .\gradlew.bat :app:c
+ompileDebugJavaWithJav
+ac > build_errors.txt 
+2>&1
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (C:\Users\S   
+ SD\An...not find     
+symbol:String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+        tvSyncTime = f
+indViewById(R.id.tvSyn
+cTime);
+                      
+                ^
+  symbol:   variable 
+tvSyncTime
+  location: class id
+C:\Users\SSD\AndroidSt
+udioProjects\ASHASmart
+Care\app\src\main\java
+\com\simats\ashasmartc
+are\SettingsActivity.j
+ava:53: error: cannot 
+find symbol
+        btnSyncNow = f
+indViewById(R.id.btnSy
+ncNow);
+                      
+                ^
+  symbol:   variable 
+btnSyncNow
+  location: class id
+C:\Users\SSD\AndroidSt
+udioProjects\ASHASmart
+Care\app\src\main\java
+\com\simats\ashasmartc
+are\SettingsActivity.j
+ava:54: error: cannot 
+find symbol
+        layoutFaqs = f
+indViewById(R.id.layou
+tFaqs);
+                      
+                ^
+  symbol:   variable 
+layoutFaqs
+  location: class id
+C:\Users\SSD\AndroidSt
+udioProjects\ASHASmart
+Care\app\src\main\java
+\com\simats\ashasmartc
+are\SettingsActivity.j
+ava:55: error: cannot 
+find symbol
+        
+layoutOfflineGuide = f
+indViewById(R.id.layou
+tOfflineGuide);
+                      
+                      
+  ^
+  symbol:   variable 
+layoutOfflineGuide
+  location: class id
+C:\Users\SSD\AndroidSt
+udioProjects\ASHASmart
+Care\app\src\main\java
+\com\simats\ashasmartc
+are\SettingsActivity.j
+ava:56: error: cannot 
+find symbol
+        
+layoutPrivacyPolicy = 
+findViewById(R.id.layo
+utPrivacyPolicy);
+                      
+                      
+   ^
+  symbol:   variable 
+layoutPrivacyPolicy
+  location: class id
+C:\Users\SSD\AndroidSt
+udioProjects\ASHASmart
+Care\app\src\main\java
+\com\simats\ashasmartc
+are\SettingsActivity.j
+ava:57: error: cannot 
+find symbol
+        layoutTerms = 
+findViewById(R.id.layo
+utTerms);
+                      
+                 ^
+  symbol:   variable 
+layoutTerms
+  location: class id
+C:\Users\SSD\AndroidSt
+udioProjects\ASHASmart
+Care\app\src\main\java
+\com\simats\ashasmartc
+are\SettingsActivity.j
+ava:58: error: cannot 
+find symbol
+        
+layoutNotifications = 
+findViewById(R.id.layo
+utNotifications);
+                      
+                      
+   ^
+  symbol:   variable 
+layoutNotifications
+  location: class id
+C:\Users\SSD\AndroidSt
+udioProjects\ASHASmart
+Care\app\src\main\java
+\com\simats\ashasmartc
+are\SettingsActivity.j
+ava:59: error: cannot 
+find symbol
+        
+bottomNavigation = fin
+dViewById(R.id.bottomN
+avigation);
+                      
+                      
+^
+  symbol:   variable 
+bottomNavigation
+  location: class id
+Note: Some input 
+files use or override 
+a deprecated API.
+Note: Recompile with 
+-Xlint:deprecation 
+for details.
+8 errors
+
+> Task :app:compileDebugJavaWithJavac FAILED
+
+[Incubating] Problems report is available at: file:///C:/Users/SSD/AndroidStudioProjects/ASHASmartCare/build/reports/problems/problems-report.html
+
+FAILURE: Build failed 
+with an exception.
+
+* What went wrong:
+Execution failed for 
+task ':app:compileDebu
+gJavaWithJavac'.
+> Compilation failed; 
+see the compiler 
+output below.
+  C:\Users\SSD\Android
+StudioProjects\ASHASma
+rtCare\app\src\main\ja
+va\com\simats\ashasmar
+tcare\SettingsActivity
+.java:52: error: 
+cannot find symbol
+          tvSyncTime 
+= findViewById(R.id.tv
+SyncTime);
+                      
+                  ^
+    symbol:   
+variable tvSyncTime
+    location: class id
+  C:\Users\SSD\Android
+StudioProjects\ASHASma
+rtCare\app\src\main\ja
+va\com\simats\ashasmar
+tcare\SettingsActivity
+.java:53: error: 
+cannot find symbol
+          btnSyncNow 
+= findViewById(R.id.bt
+nSyncNow);
+                      
+                  ^
+    symbol:   
+variable btnSyncNow
+    location: class id
+  C:\Users\SSD\Android
+StudioProjects\ASHASma
+rtCare\app\src\main\ja
+va\com\simats\ashasmar
+tcare\SettingsActivity
+.java:54: error: 
+cannot find symbol
+          layoutFaqs 
+= findViewById(R.id.la
+youtFaqs);
+                      
+                  ^
+    symbol:   
+variable layoutFaqs
+    location: class id
+  C:\Users\SSD\Android
+StudioProjects\ASHASma
+rtCare\app\src\main\ja
+va\com\simats\ashasmar
+tcare\SettingsActivity
+.java:55: error: 
+cannot find symbol
+          
+layoutOfflineGuide = f
+indViewById(R.id.layou
+tOfflineGuide);
+                      
+                      
+    ^
+    symbol:   
+variable 
+layoutOfflineGuide
+    location: class id
+  C:\Users\SSD\Android
+StudioProjects\ASHASma
+rtCare\app\src\main\ja
+va\com\simats\ashasmar
+tcare\SettingsActivity
+.java:56: error: 
+cannot find symbol
+          
+layoutPrivacyPolicy = 
+findViewById(R.id.layo
+utPrivacyPolicy);
+                      
+                      
+     ^
+    symbol:   
+variable 
+layoutPrivacyPolicy
+    location: class id
+  C:\Users\SSD\Android
+StudioProjects\ASHASma
+rtCare\app\src\main\ja
+va\com\simats\ashasmar
+tcare\SettingsActivity
+.java:57: error: 
+cannot find symbol
+          layoutTerms 
+= findViewById(R.id.la
+youtTerms);
+                      
+                   ^
+    symbol:   
+variable layoutTerms
+    location: class id
+  C:\Users\SSD\Android
+StudioProjects\ASHASma
+rtCare\app\src\main\ja
+va\com\simats\ashasmar
+tcare\SettingsActivity
+.java:58: error: 
+cannot find symbol
+          
+layoutNotifications = 
+findViewById(R.id.layo
+utNotifications);
+                      
+                      
+     ^
+    symbol:   
+variable 
+layoutNotifications
+    location: class id
+  C:\Users\SSD\Android
+StudioProjects\ASHASma
+rtCare\app\src\main\ja
+va\com\simats\ashasmar
+tcare\SettingsActivity
+.java:59: error: 
+cannot find symbol
+          
+bottomNavigation = fin
+dViewById(R.id.bottomN
+avigation);
+                      
+                      
+  ^
+    symbol:   
+variable 
+bottomNavigation
+    location: class id
+  Note: Some input 
+files use or override 
+a deprecated API.
+  Note: Recompile 
+with 
+-Xlint:deprecation 
+for details.
+  8 errors
+
+* Try:
+> Check your code and 
+dependencies to fix 
+the compilation 
+error(s)
+> Run with --scan to 
+get full insights.
+
+BUILD FAILED in 16s
+20 actionable tasks: 1 executed, 19 up-to-date
